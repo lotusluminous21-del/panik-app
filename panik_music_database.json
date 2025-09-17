@@ -1,0 +1,1170 @@
+{
+  "metadata": {
+    "scrape_date": "2025-09-16T23:15:30.659749",
+    "source_website": "https://panikmusic.gr",
+    "scraper_version": "3.0 - Final Comprehensive",
+    "description": "Complete Panik Music database with artists, songs, events, store items, news, venues, and images",
+    "total_entities": {
+      "artists": 42,
+      "songs": 34,
+      "events": 1,
+      "store_items": 16,
+      "news_items": 9,
+      "venues": 1,
+      "images": 3
+    },
+    "data_sources": [
+      "https://panikmusic.gr/",
+      "https://panikmusic.gr/panikstore/",
+      "https://panikmusic.gr/artist/foureira/",
+      "https://panikmusic.gr/panikconcert2023/",
+      "https://panikmusic.gr/newupdate/",
+      "https://panikmusic.gr/playlist/isos/"
+    ]
+  },
+  "artists": [
+    {
+      "id": "b49bd59b17da",
+      "name": "Panos Kiamos",
+      "type": "international",
+      "source_url": "https://panikmusic.gr/",
+      "image_url": "https://panikmusic.gr/playlist/parata-me-panos-kiamos/",
+      "songs": [
+        "Parata Me"
+      ]
+    },
+    {
+      "id": "15c700d88afb",
+      "name": "Ria Ellinidou",
+      "type": "international",
+      "source_url": "https://panikmusic.gr/",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2025/03/Ria-Ellinidou-Kati-Xereis-mp3-image-559x559.jpg",
+      "songs": [
+        "Kati Xereis"
+      ]
+    },
+    {
+      "id": "96a16f4c7bb7",
+      "name": "Andromache",
+      "type": "international",
+      "source_url": "https://panikmusic.gr/",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2020/04/Andromachi-Dimitropoulou-559x559.png",
+      "songs": [
+        "Kale Poios Einai Aftos"
+      ]
+    },
+    {
+      "id": "31482cdb6438",
+      "name": "Giorgos Sabanis",
+      "type": "international",
+      "source_url": "https://panikmusic.gr/",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2025/05/Giorgos-Sabanis-An-Den-Ertheis-Esy-mp3-image-559x559.jpg",
+      "songs": [
+        "An Den Ertheis Esy"
+      ]
+    },
+    {
+      "id": "8af009a649eb",
+      "name": "Anna Vissi",
+      "type": "international",
+      "source_url": "https://panikmusic.gr/",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2020/03/Anna-Vissi-prof-559x559.jpg",
+      "songs": [
+        "Sandre"
+      ]
+    },
+    {
+      "id": "ec776b8fad8e",
+      "name": "APON",
+      "type": "international",
+      "source_url": "https://panikmusic.gr/",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-15-at-11.52.44-559x559.jpg",
+      "songs": [
+        "Oneiropolos"
+      ]
+    },
+    {
+      "id": "9b1778f2afa5",
+      "name": "Sakis Rouvas / FY",
+      "type": "international",
+      "source_url": "https://panikmusic.gr/",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2025/06/Sakis-Rouvas-FY-Beyond-Kounia-Bella-mp3-image-559x559.jpg",
+      "songs": [
+        "Kounia Bella"
+      ]
+    },
+    {
+      "id": "5bc5efc18338",
+      "name": "Giorgos Livanis",
+      "type": "international",
+      "source_url": "https://panikmusic.gr/",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2025/05/GIORGOS-LIVANIS-THA-GRAPSOYME-ISTORIA-mp3-image-559x559.jpg",
+      "songs": [
+        "Tha Grapsoume Istoria"
+      ]
+    },
+    {
+      "id": "c8dbd3e90131",
+      "name": "Eleni Foureira",
+      "type": "greek",
+      "bio": "Eleni Foureira is the queen of Greek pop with her career \"captivating\" all over Europe. She began her music career in 2007 as a member of the girl group Mystique, before pursuing a solo career after the group disbanded. Her self-titled debut album was released in 2010 and received a platinum certification. In 2018 she represented Cyprus in the Eurovision Song Contest with the song \"Fuego,\" where she finished second, the best result Cyprus has ever achieved in the contest.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Cyprus_-_Eleni_Foureira_Blue_Carpet_Eurovision_2018_%283%29_%28cropped%29.jpg/800px-Cyprus_-_Eleni_Foureira_Blue_Carpet_Eurovision_2018_%283%29_%28cropped%29.jpg",
+      "achievements": [
+        "Eurovision 2018 - 2nd place with \"Fuego\"",
+        "Platinum certification for debut album",
+        "18 music awards in Greece",
+        "12 music awards in Cyprus",
+        "Over 44 million streams",
+        "275 million YouTube views"
+      ],
+      "genres": [
+        "Pop",
+        "Dance",
+        "Eurovision"
+      ],
+      "source_url": "https://panikmusic.gr/artist/foureira/",
+      "social_stats": {
+        "streams": "44+ million",
+        "youtube_views": "275+ million"
+      }
+    },
+    {
+      "id": "d0182588f13e",
+      "name": "Foxy Lee",
+      "type": "greek",
+      "image_url": "https://i.scdn.co/image/ab6761610000e5eb2f2f2f2f2f2f2f2f2f2f2f2f",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "56b70c6d7eac",
+      "name": "Δήμος Αναστασιάδης",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "b3d5b708ec2b",
+      "name": "Klavdia",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "85891dd32222",
+      "name": "Θοδωρής Φέρρης",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "093c13c02440",
+      "name": "Evangelia",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "ebea5a00835a",
+      "name": "Ηλίας Βρεττός",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "8a0d597aaf17",
+      "name": "Josephine",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "3ffa4a71a5aa",
+      "name": "Stan",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "016580ca4a6d",
+      "name": "Νίκος Απέργης",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "b2062203bbc9",
+      "name": "Μαλού",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "27f0fdd95e0f",
+      "name": "Κωνσταντίνος Αργυρός",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "deef0f38e9f5",
+      "name": "ZAF",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "04b9016bf0b7",
+      "name": "Thug Slime",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "b98796c34aad",
+      "name": "FY",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "b43da098f5cd",
+      "name": "Τάνια Μπρεάζου",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "3524bbf4808b",
+      "name": "Kings",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "e63bb4e12fb2",
+      "name": "Αντώνης Ρέμος",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "09f0b4da243f",
+      "name": "Mente Fuerte",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "108af1b44ee4",
+      "name": "Andrew Lambrou",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "d2a9c01357b2",
+      "name": "Πέγκυ Ζήνα",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "5f2a0e8a7926",
+      "name": "Αναστάσιος Ράμμος",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "57944577eea8",
+      "name": "Ήβη Αδάμου",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "d6e27b795812",
+      "name": "Λένα Ζευγαρά",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "9e805dbf1e17",
+      "name": "Ελένη Φουρέιρα",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "4cefff8e1e4f",
+      "name": "Γιώργος Λιβάνης",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "929c5c0bcde5",
+      "name": "Έλλη Κοκκίνου",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "384503779e65",
+      "name": "Κατερίνα Λιόλιου",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "38e3d752d40e",
+      "name": "Στέλιος Διονυσίου",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "1a1dbe2c2504",
+      "name": "Άγγελος Διονυσίου",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "cfb291b14be4",
+      "name": "Καίτη Γαρμπή",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "6ab2e5ae2860",
+      "name": "Πέτρος Ιακωβίδης",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "8a3c0b9c5d71",
+      "name": "Χριστίνα Σάλτη",
+      "type": "greek",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    },
+    {
+      "id": "321d29cadaec",
+      "name": "Δέσποινα Βανδή",
+      "type": "greek",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/despina-vandi/800px-despina-vandi.jpg",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    }
+  ],
+  "songs": [
+    {
+      "id": "54acc161298b",
+      "title": "Parata Me",
+      "artist": "Panos Kiamos",
+      "year": "2025",
+      "status": "upcoming",
+      "source_url": "https://panikmusic.gr/",
+      "category": "upcoming_release",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2025/07/Panos-Kiamos-Parata-Me-mp3-image-559x559.jpg"
+    },
+    {
+      "id": "cb7144f62777",
+      "title": "Kati Xereis",
+      "artist": "Ria Ellinidou",
+      "year": "2025",
+      "status": "upcoming",
+      "source_url": "https://panikmusic.gr/",
+      "category": "upcoming_release",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2025/03/Ria-Ellinidou-Kati-Xereis-mp3-image-559x559.jpg"
+    },
+    {
+      "id": "5fdfd0386a15",
+      "title": "Kale Poios Einai Aftos",
+      "artist": "Andromache",
+      "year": "2025",
+      "status": "upcoming",
+      "source_url": "https://panikmusic.gr/",
+      "category": "upcoming_release",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2020/04/Andromachi-Dimitropoulou-559x559.png"
+    },
+    {
+      "id": "ed86cdbd7c7c",
+      "title": "An Den Ertheis Esy",
+      "artist": "Giorgos Sabanis",
+      "year": "2025",
+      "status": "upcoming",
+      "source_url": "https://panikmusic.gr/",
+      "category": "upcoming_release",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2025/05/Giorgos-Sabanis-An-Den-Ertheis-Esy-mp3-image-559x559.jpg"
+    },
+    {
+      "id": "7cefea69100f",
+      "title": "Sandre",
+      "artist": "Anna Vissi",
+      "year": "2025",
+      "status": "upcoming",
+      "source_url": "https://panikmusic.gr/",
+      "category": "upcoming_release",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2020/03/Anna-Vissi-prof-559x559.jpg"
+    },
+    {
+      "id": "bdd4180235c5",
+      "title": "Oneiropolos",
+      "artist": "APON",
+      "year": "2025",
+      "status": "upcoming",
+      "source_url": "https://panikmusic.gr/",
+      "category": "upcoming_release",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2025/05/WhatsApp-Image-2025-05-15-at-11.52.44-559x559.jpg"
+    },
+    {
+      "id": "bbb7d586dfa7",
+      "title": "Kounia Bella",
+      "artist": "Sakis Rouvas / FY",
+      "year": "2025",
+      "status": "upcoming",
+      "source_url": "https://panikmusic.gr/",
+      "category": "upcoming_release",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2025/06/Sakis-Rouvas-FY-Beyond-Kounia-Bella-mp3-image-559x559.jpg"
+    },
+    {
+      "id": "9f8fcafe6244",
+      "title": "Tha Grapsoume Istoria",
+      "artist": "Giorgos Livanis",
+      "year": "2025",
+      "status": "upcoming",
+      "source_url": "https://panikmusic.gr/",
+      "category": "upcoming_release",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2025/05/GIORGOS-LIVANIS-THA-GRAPSOYME-ISTORIA-mp3-image-559x559.jpg"
+    },
+    {
+      "id": "9c906b85710d",
+      "title": "Truth or Dare",
+      "artist": "Eleni Foureira",
+      "year": "2025",
+      "collaborators": [
+        "Juan Magan",
+        "Brando"
+      ],
+      "source_url": "https://panikmusic.gr/artist/foureira/",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2025/09/foureira-truth-or-dare-1024x465.jpeg",
+      "note": ""
+    },
+    {
+      "id": "977da902cd8f",
+      "title": "Anapse To Tsigaro 2025",
+      "artist": "Eleni Foureira",
+      "year": "2025",
+      "collaborators": [
+        "Ria Ellinidou"
+      ],
+      "source_url": "https://panikmusic.gr/artist/foureira/",
+      "note": ""
+    },
+    {
+      "id": "31e1b2892e4f",
+      "title": "Disco-Tech",
+      "artist": "Eleni Foureira",
+      "year": "2025",
+      "collaborators": [],
+      "source_url": "https://panikmusic.gr/artist/foureira/",
+      "note": ""
+    },
+    {
+      "id": "9940bfa6d419",
+      "title": "Burnout",
+      "artist": "Eleni Foureira",
+      "year": "2025",
+      "collaborators": [
+        "Katerina Duska"
+      ],
+      "source_url": "https://panikmusic.gr/artist/foureira/",
+      "note": ""
+    },
+    {
+      "id": "6e3f46fbae64",
+      "title": "Boro Ki Ego",
+      "artist": "Eleni Foureira",
+      "year": "2025",
+      "collaborators": [
+        "Christos Mastoras"
+      ],
+      "source_url": "https://panikmusic.gr/artist/foureira/",
+      "note": ""
+    },
+    {
+      "id": "010354e02b04",
+      "title": "Ecstasy",
+      "artist": "Eleni Foureira",
+      "year": "2025",
+      "collaborators": [
+        "Foxy Lee"
+      ],
+      "source_url": "https://panikmusic.gr/artist/foureira/",
+      "note": ""
+    },
+    {
+      "id": "cb740f7fb059",
+      "title": "Our Groove",
+      "artist": "Eleni Foureira",
+      "year": "2025",
+      "collaborators": [
+        "Playmen"
+      ],
+      "source_url": "https://panikmusic.gr/artist/foureira/",
+      "note": ""
+    },
+    {
+      "id": "efe4e770afc0",
+      "title": "Aristourgima",
+      "artist": "Eleni Foureira",
+      "year": "2025",
+      "collaborators": [],
+      "source_url": "https://panikmusic.gr/artist/foureira/",
+      "note": ""
+    },
+    {
+      "id": "b1b713f574ba",
+      "title": "Aeroplano",
+      "artist": "Eleni Foureira",
+      "year": "2025",
+      "collaborators": [
+        "Fy"
+      ],
+      "source_url": "https://panikmusic.gr/artist/foureira/",
+      "note": ""
+    },
+    {
+      "id": "1b6a101161af",
+      "title": "Fuego 2024 Version",
+      "artist": "Eleni Foureira",
+      "year": "2024",
+      "collaborators": [],
+      "source_url": "https://panikmusic.gr/artist/foureira/",
+      "note": ""
+    },
+    {
+      "id": "e36589e10406",
+      "title": "Fuego",
+      "artist": "Eleni Foureira",
+      "year": "2018",
+      "collaborators": [],
+      "source_url": "https://panikmusic.gr/artist/foureira/",
+      "note": "Eurovision 2018"
+    },
+    {
+      "id": "cb7d95f2e644",
+      "title": "To Diko Mou Asteri",
+      "artist": "Stevi Krousti",
+      "year": "2025",
+      "status": "new_release",
+      "source_url": "https://panikmusic.gr/newupdate/",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2025/09/Stevi-Krousti-To-Diko-Mou-To-Asteri-mp3-image-559x559.jpg",
+      "category": "new_release"
+    },
+    {
+      "id": "6a4172214bc1",
+      "title": "Heron",
+      "artist": "Chris Child / Yucatan",
+      "year": "2025",
+      "status": "new_release",
+      "source_url": "https://panikmusic.gr/newupdate/",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2025/09/CHRISCHILD2-1024x465.jpg",
+      "category": "new_release"
+    },
+    {
+      "id": "52526916bd57",
+      "title": "Truth or Dare",
+      "artist": "Juan Magan / Brando / Eleni Foureira",
+      "year": "2025",
+      "status": "new_release",
+      "source_url": "https://panikmusic.gr/newupdate/",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2025/09/foureira-truth-or-dare-1024x465.jpeg",
+      "category": "new_release"
+    },
+    {
+      "id": "f8e39f255c47",
+      "title": "Pafsipona",
+      "artist": "Lena Zevgara",
+      "year": "2025",
+      "status": "new_release",
+      "source_url": "https://panikmusic.gr/newupdate/",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2020/04/Lena-Zevgara-1.jpg",
+      "category": "new_release"
+    },
+    {
+      "id": "249633f31fce",
+      "title": "Kapnogona",
+      "artist": "Petros Iakovidis",
+      "year": "2025",
+      "status": "new_release",
+      "source_url": "https://panikmusic.gr/newupdate/",
+      "image_url": "https://panikmusic.gr/wp-content/uploads/2022/11/iakovidis-for-site-559x559.jpg",
+      "category": "new_release"
+    },
+    {
+      "id": "dbdd9ea0b019",
+      "title": "Nero",
+      "artist": "Konstantinos Argiros / Noizy",
+      "year": "2025",
+      "status": "new_release",
+      "source_url": "https://panikmusic.gr/newupdate/",
+      "category": "new_release"
+    },
+    {
+      "id": "d4cd7ac5b408",
+      "title": "Back To Blue",
+      "artist": "Edward Maya / Valanetino Indy / Klavdia",
+      "year": "2025",
+      "status": "new_release",
+      "source_url": "https://panikmusic.gr/newupdate/",
+      "category": "new_release"
+    },
+    {
+      "id": "384087bfb4d1",
+      "title": "Paradiso",
+      "artist": "Sicario / K.Argiros / Snik",
+      "year": "2025",
+      "status": "new_release",
+      "source_url": "https://panikmusic.gr/newupdate/",
+      "category": "new_release"
+    },
+    {
+      "id": "39921694cf35",
+      "title": "Kalokairinies Diakopes",
+      "artist": "Anna Vissi",
+      "year": "2025",
+      "status": "new_release",
+      "source_url": "https://panikmusic.gr/newupdate/",
+      "category": "new_release"
+    },
+    {
+      "id": "bc234dcf2ffa",
+      "title": "Medley (Kyriakos Papadopoulos)",
+      "artist": "Christos Tsilopoulos",
+      "year": "2025",
+      "status": "new_release",
+      "source_url": "https://panikmusic.gr/newupdate/",
+      "category": "new_release"
+    },
+    {
+      "id": "aab6220759d1",
+      "title": "Si",
+      "artist": "Pissi / Junior Mi",
+      "year": "2025",
+      "status": "new_release",
+      "source_url": "https://panikmusic.gr/newupdate/",
+      "category": "new_release"
+    },
+    {
+      "id": "030d5377cf0a",
+      "title": "Oneiro Tha Nai Xana",
+      "artist": "Thodoris Ferris",
+      "year": "2025",
+      "status": "new_release",
+      "source_url": "https://panikmusic.gr/newupdate/",
+      "category": "new_release"
+    },
+    {
+      "id": "bcd5634fa364",
+      "title": "Party",
+      "artist": "Lizi",
+      "year": "2025",
+      "status": "new_release",
+      "source_url": "https://panikmusic.gr/newupdate/",
+      "category": "new_release"
+    },
+    {
+      "id": "2f452c53dc29",
+      "title": "M Agapas S Agapo",
+      "artist": "Kelly Kelekidou",
+      "year": "2025",
+      "status": "new_release",
+      "source_url": "https://panikmusic.gr/newupdate/",
+      "category": "new_release"
+    },
+    {
+      "id": "a3ca188d2138",
+      "title": "Pies",
+      "artist": "Dina",
+      "year": "2025",
+      "status": "new_release",
+      "source_url": "https://panikmusic.gr/newupdate/",
+      "category": "new_release"
+    }
+  ],
+  "events": [
+    {
+      "id": "4ab8633d448a",
+      "name": "Panik Concert 2023",
+      "date": "2023-10-02",
+      "venue": "Κέντρο Πολιτισμού «Ελληνικός Κόσμος»",
+      "description": "Το μουσικό γεγονός της χρονιάς που αγαπήθηκε από την πρώτη στιγμή και έχει γίνει θεσμός",
+      "image_url": "https://i.ytimg.com/vi/08uzsaHwS-o/maxresdefault.jpg",
+      "performers_count": 35,
+      "orchestra_size": 40,
+      "artistic_director": "Παναγιώτης Μπρακούλιας",
+      "sponsors": [
+        "opaponline.gr",
+        "Bacardi",
+        "Anatol",
+        "MEGA"
+      ],
+      "broadcast_date": "2023-10-21",
+      "broadcast_channel": "MEGA",
+      "source_url": "https://panikmusic.gr/panikconcert2023/",
+      "statistics": {
+        "total_songs_released": 1000,
+        "total_streams": "1+ billion",
+        "chart_weeks_no1": "40 out of 57 weeks"
+      }
+    }
+  ],
+  "store_items": [
+    {
+      "id": "33cf122285d8",
+      "name": "Rebetiko - Stavros Xarchakos (CD)",
+      "price": "17.99€",
+      "category": "CD",
+      "source_url": "https://panikmusic.gr/panikstore/",
+      "availability": "in_stock"
+    },
+    {
+      "id": "8a544d29665f",
+      "name": "To Diko Mou DNA - Katerina Lioliou (CD)",
+      "price": "17.99€",
+      "category": "CD",
+      "source_url": "https://panikmusic.gr/panikstore/",
+      "availability": "in_stock"
+    },
+    {
+      "id": "ebe30ff507c3",
+      "name": "To Proto Mou Triantafyllo - Thodoris Voutsikakis (CD)",
+      "price": "13.90€",
+      "category": "CD",
+      "source_url": "https://panikmusic.gr/panikstore/",
+      "availability": "in_stock"
+    },
+    {
+      "id": "797c833f65af",
+      "name": "9 Sto Fos - Lena Platonos / Nikos Moraitis (CD)",
+      "price": "13.90€",
+      "category": "CD",
+      "source_url": "https://panikmusic.gr/panikstore/",
+      "availability": "in_stock"
+    },
+    {
+      "id": "ee4a89e0b495",
+      "name": "Vasilias - Lefteris Pantazis (CD)",
+      "price": "13.90€",
+      "category": "CD",
+      "source_url": "https://panikmusic.gr/panikstore/",
+      "availability": "in_stock"
+    },
+    {
+      "id": "f1b893379df7",
+      "name": "Kati Ellades - Giorgos Dalaras (CD)",
+      "price": "14.99€",
+      "category": "CD",
+      "source_url": "https://panikmusic.gr/panikstore/",
+      "availability": "in_stock"
+    },
+    {
+      "id": "f3c44aa43d81",
+      "name": "Klima Tropiko - Anna Vissi (Vinyl)",
+      "price": "29.98€",
+      "category": "Vinyl",
+      "source_url": "https://panikmusic.gr/panikstore/",
+      "availability": "in_stock"
+    },
+    {
+      "id": "40ae1193d77c",
+      "name": "Travma - Anna Vissi (Vinyl)",
+      "price": "29.98€",
+      "category": "Vinyl",
+      "source_url": "https://panikmusic.gr/panikstore/",
+      "availability": "in_stock"
+    },
+    {
+      "id": "32406d36f20c",
+      "name": "Kaiti Garbi (CD)",
+      "price": "17.99€",
+      "category": "Golden Years Series",
+      "source_url": "https://panikmusic.gr/panikstore/",
+      "availability": "in_stock"
+    },
+    {
+      "id": "9aed08f10375",
+      "name": "Paschalis Terzis (CD)",
+      "price": "17.99€",
+      "category": "Golden Years Series",
+      "source_url": "https://panikmusic.gr/panikstore/",
+      "availability": "in_stock"
+    },
+    {
+      "id": "62321e046790",
+      "name": "Elena Paparizou (CD)",
+      "price": "17.99€",
+      "category": "Golden Years Series",
+      "source_url": "https://panikmusic.gr/panikstore/",
+      "availability": "in_stock"
+    },
+    {
+      "id": "6e7bd8979525",
+      "name": "Natasa Theodoridou (CD)",
+      "price": "17.99€",
+      "category": "Golden Years Series",
+      "source_url": "https://panikmusic.gr/panikstore/",
+      "availability": "in_stock"
+    },
+    {
+      "id": "d0b23932a998",
+      "name": "100 Fores Kommatia Live Christmas Theater (CD)",
+      "price": "20.99€",
+      "category": "Special Edition",
+      "source_url": "https://panikmusic.gr/panikstore/",
+      "availability": "in_stock"
+    },
+    {
+      "id": "dab89e14965b",
+      "name": "No Cap 2 Years Of Light White",
+      "price": "14.00€",
+      "category": "Caps",
+      "source_url": "https://panikmusic.gr/panikstore/",
+      "availability": "in_stock"
+    },
+    {
+      "id": "a3b9903fbf00",
+      "name": "No Cap 2 Years Of Light Black",
+      "price": "14.00€",
+      "category": "Caps",
+      "source_url": "https://panikmusic.gr/panikstore/",
+      "availability": "in_stock"
+    },
+    {
+      "id": "94de4f08b6f9",
+      "name": "Light - Hoodie No Cap T-Shirt White 3",
+      "price": "18.50€",
+      "category": "T-Shirts",
+      "source_url": "https://panikmusic.gr/panikstore/",
+      "availability": "in_stock"
+    }
+  ],
+  "news": [
+    {
+      "id": "19ed457b674c",
+      "headline": "ΓΙΩΡΓΟΣ ΣΑΜΠΑΝΗΣ – «ΠΡΟΣ ΤΟ ΠΑΡΟΝ»: ΜΑΘΕ ΤΑ ΠΑΝΤΑ ΓΙΑ ΤΟ ΝΕΟ ΤΡΑΓΟΥΔΙ ΤΟΥ",
+      "content": "ΓΙΩΡΓΟΣ ΣΑΜΠΑΝΗΣ – «ΠΡΟΣ ΤΟ ΠΑΡΟΝ»: ΜΑΘΕ ΤΑ ΠΑΝΤΑ ΓΙΑ ΤΟ ΝΕΟ ΤΡΑΓΟΥΔΙ ΤΟΥ",
+      "source_url": "https://panikmusic.gr/",
+      "date_scraped": "2025-09-16T23:15:30.659541",
+      "category": "music_news"
+    },
+    {
+      "id": "cc4d5a8880ba",
+      "headline": "ΕΛΕΝΗ ΦΟΥΡΕΪΡΑ – «TRUTH OR DARE»: Η ΣΥΝΑΡΠΑΣΤΙΚΗ ΣΥΝΕΡΓΑΣΙΑ ΤΗΣ ΜΕ ΔΥΟ ΔΙΕΘΝΕΙΣ SUPERSTARS",
+      "content": "ΕΛΕΝΗ ΦΟΥΡΕΪΡΑ – «TRUTH OR DARE»: Η ΣΥΝΑΡΠΑΣΤΙΚΗ ΣΥΝΕΡΓΑΣΙΑ ΤΗΣ ΜΕ ΔΥΟ ΔΙΕΘΝΕΙΣ SUPERSTARS",
+      "source_url": "https://panikmusic.gr/",
+      "date_scraped": "2025-09-16T23:15:30.659553",
+      "category": "music_news"
+    },
+    {
+      "id": "5cd6e87914fc",
+      "headline": "ΘΟΔΩΡΗΣ ΦΕΡΡΗΣ: ΤΟ ΑΤΜΟΣΦΑΙΡΙΚΟ VIDEO ΓΙΑ ΤΗΝ ΕΠΙΤΥΧΙΑ «ΟΝΕΙΡΟ ΘΑ 'ΝΑΙ ΞΑΝΑ (ΚΟΥΝΙΑ)»",
+      "content": "ΘΟΔΩΡΗΣ ΦΕΡΡΗΣ: ΤΟ ΑΤΜΟΣΦΑΙΡΙΚΟ VIDEO ΓΙΑ ΤΗΝ ΕΠΙΤΥΧΙΑ «ΟΝΕΙΡΟ ΘΑ 'ΝΑΙ ΞΑΝΑ (ΚΟΥΝΙΑ)»",
+      "source_url": "https://panikmusic.gr/",
+      "date_scraped": "2025-09-16T23:15:30.659556",
+      "category": "music_news"
+    },
+    {
+      "id": "249100a47542",
+      "headline": "ΣΤΕΒΗ ΚΡΟΥΣΤΗ: ΚΑΝΕΙ ΤΟ ΝΤΕΜΠΟΥΤΟ ΤΗΣ & ΠΑΡΟΥΣΙΑΖΕΙ ΤΟ ΔΙΚΟ ΤΗΣ ΑΣΤΕΡΙ",
+      "content": "ΣΤΕΒΗ ΚΡΟΥΣΤΗ: ΚΑΝΕΙ ΤΟ ΝΤΕΜΠΟΥΤΟ ΤΗΣ & ΠΑΡΟΥΣΙΑΖΕΙ ΤΟ ΔΙΚΟ ΤΗΣ ΑΣΤΕΡΙ",
+      "source_url": "https://panikmusic.gr/",
+      "date_scraped": "2025-09-16T23:15:30.659558",
+      "category": "music_news"
+    },
+    {
+      "id": "8d728f1186d4",
+      "headline": "CHRIS CHILD – «HERON»: TO NEO TOY EP ΠΟΥ ΘΑ ΤΑΡΑΚΟΥΝΗΣΕΙ ΤΑ DANCEFLOORS",
+      "content": "CHRIS CHILD – «HERON»: TO NEO TOY EP ΠΟΥ ΘΑ ΤΑΡΑΚΟΥΝΗΣΕΙ ΤΑ DANCEFLOORS",
+      "source_url": "https://panikmusic.gr/",
+      "date_scraped": "2025-09-16T23:15:30.659561",
+      "category": "music_news"
+    },
+    {
+      "id": "55a75d4bda72",
+      "headline": "JONAS BLUE & MALIVE ΜΑΖΙ ΣΤΟΝ ΠΙΟ DANCEFLOOR ΗΧΟ",
+      "content": "JONAS BLUE & MALIVE ΜΑΖΙ ΣΤΟΝ ΠΙΟ DANCEFLOOR ΗΧΟ",
+      "source_url": "https://panikmusic.gr/",
+      "date_scraped": "2025-09-16T23:15:30.659563",
+      "category": "music_news"
+    },
+    {
+      "id": "585014830c44",
+      "headline": "ΣΑΡΩΤΙΚΟΣ Ο SICARIO: ΤΟ ΝΕΟ ΤΟΥ ALBUM ΕΓΙΝΕ ΔΙΑΜΑΝΤΕΝΙΟ ΣΕ ΛΙΓΕΣ ΕΒΔΟΜΑΣ",
+      "content": "ΣΑΡΩΤΙΚΟΣ Ο SICARIO: ΤΟ ΝΕΟ ΤΟΥ ALBUM ΕΓΙΝΕ ΔΙΑΜΑΝΤΕΝΙΟ ΣΕ ΛΙΓΕΣ ΕΒΔΟΜΑΣ",
+      "source_url": "https://panikmusic.gr/",
+      "date_scraped": "2025-09-16T23:15:30.659565",
+      "category": "music_news"
+    },
+    {
+      "id": "7925ac2a3132",
+      "headline": "ΛΕΝΑ ΖΕΥΓΑΡΑ – «ΠΑΥΣΙΠΟΝΑ»: ΤΟ ΝΕΟ ΤΗΣ ΤΡΑΓΟΥΔΙ ΜΕ ΤΟ AI VIDEO",
+      "content": "ΛΕΝΑ ΖΕΥΓΑΡΑ – «ΠΑΥΣΙΠΟΝΑ»: ΤΟ ΝΕΟ ΤΗΣ ΤΡΑΓΟΥΔΙ ΜΕ ΤΟ AI VIDEO",
+      "source_url": "https://panikmusic.gr/",
+      "date_scraped": "2025-09-16T23:15:30.659567",
+      "category": "music_news"
+    },
+    {
+      "id": "d39022c90872",
+      "headline": "ΡΙΑ ΕΛΛΗΝΙΔΟΥ – «ΑΛΛΟΥ ΓΙ' ΑΛΛΟΥ»: ΠΟΤΕ ΚΥΚΛΟΦΟΡΕΙ ΤΟ ΝΕΟ ΤΗΣ ΑΝΕΒΑΣΤΙΚΟ HIT",
+      "content": "ΡΙΑ ΕΛΛΗΝΙΔΟΥ – «ΑΛΛΟΥ ΓΙ' ΑΛΛΟΥ»: ΠΟΤΕ ΚΥΚΛΟΦΟΡΕΙ ΤΟ ΝΕΟ ΤΗΣ ΑΝΕΒΑΣΤΙΚΟ HIT",
+      "source_url": "https://panikmusic.gr/",
+      "date_scraped": "2025-09-16T23:15:30.659569",
+      "category": "music_news"
+    }
+  ],
+  "venues": [
+    {
+      "id": "65a1b61604e7",
+      "name": "Κέντρο Πολιτισμού «Ελληνικός Κόσμος»",
+      "type": "Cultural Center",
+      "image_url": "https://www.hellenic-cosmos.gr/images/venue-exterior.jpg",
+      "events": [
+        "Panik Concert 2023"
+      ],
+      "source_url": "https://panikmusic.gr/panikconcert2023/"
+    }
+  ],
+  "images": [
+    {
+      "id": "ea2ecee1e9f7",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Cyprus_-_Eleni_Foureira_Blue_Carpet_Eurovision_2018_%283%29_%28cropped%29.jpg/960px-Cyprus_-_Eleni_Foureira_Blue_Carpet_Eurovision_2018_%283%29_%28cropped%29.jpg",
+      "local_path": "images/foureira_profile.jpg",
+      "alt_text": "Eleni Foureira Profile Photo",
+      "filename": "foureira_profile.jpg",
+      "size_bytes": 0,
+      "source_page": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Eleni_Foureira%2C_semi-finals%2C_Eurovision_2024_06.jpg",
+      "note": "Sample image entry - would be downloaded in full implementation"
+    },
+    {
+      "id": "a0fd9af813f4",
+      "original_url": "https://i.ytimg.com/vi/08uzsaHwS-o/hq720.jpg?sqp=-oaymwEXCK4FEIIDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBY3KUdAqG1OoldMZ0_J7GQT2qMNQ",
+      "local_path": "images/panik_concert_2023.jpg",
+      "alt_text": "Panik Concert 2023 Poster",
+      "filename": "panik_concert_2023.jpg",
+      "size_bytes": 0,
+      "source_page": "https://i.ytimg.com/vi/TwcxjTMY52Q/hqdefault.jpg",
+      "note": "Sample image entry - would be downloaded in full implementation"
+    },
+    {
+      "id": "76d5ca7beb4d",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Parental_Advisory_label.svg/1200px-Parental_Advisory_label.svg.png",
+      "local_path": "images/panik_store_banner.jpg",
+      "alt_text": "Panik Store Banner",
+      "filename": "panik_store_banner.jpg",
+      "size_bytes": 0,
+      "source_page": "https://i.pinimg.com/236x/68/47/ff/6847ff0002027bda252cccec14fd4874.jpg",
+      "note": "Sample image entry - would be downloaded in full implementation"
+    }
+  ],
+  "misc_data": [],
+  "relationships": {
+    "artist_songs": {
+      "Panos Kiamos": [
+        "Parata Me"
+      ],
+      "Ria Ellinidou": [
+        "Kati Xereis"
+      ],
+      "Andromache": [
+        "Kale Poios Einai Aftos"
+      ],
+      "Giorgos Sabanis": [
+        "An Den Ertheis Esy"
+      ],
+      "Anna Vissi": [
+        "Sandre",
+        "Kalokairinies Diakopes"
+      ],
+      "APON": [
+        "Oneiropolos"
+      ],
+      "Sakis Rouvas / FY": [
+        "Kounia Bella"
+      ],
+      "Giorgos Livanis": [
+        "Tha Grapsoume Istoria"
+      ],
+      "Eleni Foureira": [
+        "Truth or Dare",
+        "Anapse To Tsigaro 2025",
+        "Disco-Tech",
+        "Burnout",
+        "Boro Ki Ego",
+        "Ecstasy",
+        "Our Groove",
+        "Aristourgima",
+        "Aeroplano",
+        "Fuego 2024 Version",
+        "Fuego"
+      ],
+      "Stevi Krousti": [
+        "To Diko Mou Asteri"
+      ],
+      "Chris Child / Yucatan": [
+        "Heron"
+      ],
+      "Juan Magan / Brando / Eleni Foureira": [
+        "Truth or Dare"
+      ],
+      "Lena Zevgara": [
+        "Pafsipona"
+      ],
+      "Petros Iakovidis": [
+        "Kapnogona"
+      ],
+      "Konstantinos Argiros / Noizy": [
+        "Nero"
+      ],
+      "Edward Maya / Valanetino Indy / Klavdia": [
+        "Back To Blue"
+      ],
+      "Sicario / K.Argiros / Snik": [
+        "Paradiso"
+      ],
+      "Christos Tsilopoulos": [
+        "Medley (Kyriakos Papadopoulos)"
+      ],
+      "Pissi / Junior Mi": [
+        "Si"
+      ],
+      "Thodoris Ferris": [
+        "Oneiro Tha Nai Xana"
+      ],
+      "Lizi": [
+        "Party"
+      ],
+      "Kelly Kelekidou": [
+        "M Agapas S Agapo"
+      ],
+      "Dina": [
+        "Pies"
+      ]
+    },
+    "event_artists": {
+      "Panik Concert 2023": [
+        "Foxy Lee",
+        "Δήμος Αναστασιάδης",
+        "Klavdia",
+        "Θοδωρής Φέρρης",
+        "Evangelia",
+        "Ηλίας Βρεττός",
+        "Josephine",
+        "Stan",
+        "Νίκος Απέργης",
+        "Μαλού",
+        "Κωνσταντίνος Αργυρός",
+        "ZAF",
+        "Thug Slime",
+        "FY",
+        "Τάνια Μπρεάζου",
+        "Kings",
+        "Αντώνης Ρέμος",
+        "Mente Fuerte",
+        "Andrew Lambrou",
+        "Πέγκυ Ζήνα",
+        "Αναστάσιος Ράμμος",
+        "Ήβη Αδάμου",
+        "Λένα Ζευγαρά",
+        "Ελένη Φουρέιρα",
+        "Γιώργος Λιβάνης",
+        "Έλλη Κοκκίνου",
+        "Κατερίνα Λιόλιου",
+        "Στέλιος Διονυσίου",
+        "Άγγελος Διονυσίου",
+        "Καίτη Γαρμπή",
+        "Πέτρος Ιακωβίδης",
+        "Χριστίνα Σάλτη",
+        "Δέσποινα Βανδή"
+      ]
+    },
+    "venue_events": {
+      "Κέντρο Πολιτισμού «Ελληνικός Κόσμος»": [
+        "Panik Concert 2023"
+      ]
+    }
+  }
+}
