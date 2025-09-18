@@ -188,7 +188,7 @@ const HeroSection = ({ onDiscoverPress }: { onDiscoverPress: () => void }) => {
         <VideoView
           style={{ width: '100%', height: '100%' }}
           player={player}
-          allowsFullscreen={false}
+          fullscreenOptions={{ enable: false }}
           showsTimecodes={false}
           nativeControls={false}
           contentFit="cover"

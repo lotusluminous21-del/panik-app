@@ -1,0 +1,1040 @@
+[
+  {
+    "event_id": "panik_event_001",
+    "title": "K.Argiros & E.Foureira & G.Kakosaios | Teatro",
+    "description": "Live performance by K.Argiros, E.Foureira, G.Kakosaios at Teatro Athens",
+    "venue": {
+      "name": "Teatro Athens",
+      "location": "Athens, Greece",
+      "address": "",
+      "city": "Athens",
+      "country": "Greece"
+    },
+    "artists": [
+      "K.Argiros",
+      "E.Foureira",
+      "G.Kakosaios"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2021/11/ARGIROS-FOUREIRA-TEATRO-1024x1024.jpeg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201412",
+    "status": "upcoming",
+    "schedule": "Every Saturday"
+  },
+  {
+    "event_id": "panik_event_002",
+    "title": "Nikos Apergis | Cabaret",
+    "description": "Live performance by Nikos Apergis at Cabaret",
+    "venue": {
+      "name": "Cabaret",
+      "location": "Greece",
+      "address": "",
+      "city": "Greece",
+      "country": "Greece"
+    },
+    "artists": [
+      "Nikos Apergis"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2021/12/apergis-cabaret-poster-1-725x1024.jpg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201425",
+    "status": "upcoming",
+    "schedule": "Every Friday & Saturday"
+  },
+  {
+    "event_id": "panik_event_003",
+    "title": "N.Vertis / Krystalia / V.Kakouriotis / G.Arvanitidis / C.Savva | Yton",
+    "description": "Live performance by N.Vertis, Krystalia, V.Kakouriotis, G.Arvanitidis, C.Savva at Yton",
+    "venue": {
+      "name": "Yton",
+      "location": "Greece",
+      "address": "",
+      "city": "Greece",
+      "country": "Greece"
+    },
+    "artists": [
+      "N.Vertis",
+      "Krystalia",
+      "V.Kakouriotis",
+      "G.Arvanitidis",
+      "C.Savva"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2021/10/WhatsApp-Image-2021-10-01-at-12.11.24-PM-1024x1024.jpeg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201431",
+    "status": "upcoming",
+    "schedule": "Every Saturday"
+  },
+  {
+    "event_id": "panik_event_004",
+    "title": "Sakis Rouvas & Elli Kokkinou | Pyli A",
+    "description": "Live performance by Sakis Rouvas, Elli Kokkinou at Pyli A",
+    "venue": {
+      "name": "Pyli A",
+      "location": "Greece",
+      "address": "",
+      "city": "Greece",
+      "country": "Greece"
+    },
+    "artists": [
+      "Sakis Rouvas",
+      "Elli Kokkinou"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2022/04/Sakis-Rouvas_Elli-Kokkinou_Pyli-A.jpg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201435",
+    "status": "upcoming",
+    "schedule": "Every Friday"
+  },
+  {
+    "event_id": "panik_event_005",
+    "title": "N.Oikonomopoulos & P.Iakovidis & I.Adamou | Fantasia Live",
+    "description": "Live performance by N.Oikonomopoulos, P.Iakovidis, I.Adamou at Fantasia Live",
+    "venue": {
+      "name": "Fantasia Live",
+      "location": "Greece",
+      "address": "",
+      "city": "Greece",
+      "country": "Greece"
+    },
+    "artists": [
+      "N.Oikonomopoulos",
+      "P.Iakovidis",
+      "I.Adamou"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2022/05/Adamou_Fantasia_Post-Final-1024x1024.jpg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201438",
+    "status": "upcoming",
+    "schedule": "Every Wednesday"
+  },
+  {
+    "event_id": "panik_event_006",
+    "title": "Nearchos | Story Venue Cyprus",
+    "description": "Live performance by Nearchos at Story Venue Cyprus",
+    "venue": {
+      "name": "Story Venue Cyprus",
+      "location": "Cyprus",
+      "address": "",
+      "city": "Cyprus",
+      "country": "Cyprus"
+    },
+    "artists": [
+      "Nearchos"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2021/11/nearxos-1024x1024.jpg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201441",
+    "status": "upcoming",
+    "schedule": "Every Friday & Saturday"
+  },
+  {
+    "event_id": "panik_event_007",
+    "title": "Giannis Grosis | Nalu Athens",
+    "description": "Live performance by Giannis Grosis at Nalu Athens",
+    "venue": {
+      "name": "Nalu Athens",
+      "location": "Athens, Greece",
+      "address": "",
+      "city": "Athens",
+      "country": "Greece"
+    },
+    "artists": [
+      "Giannis Grosis"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2021/11/grosis.jpg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201444",
+    "status": "upcoming",
+    "schedule": "Every Saturday"
+  },
+  {
+    "event_id": "panik_event_008",
+    "title": "Venia Karagiannidou | Studio 3 Thessaloniki",
+    "description": "Live performance by Venia Karagiannidou at Studio 3 Thessaloniki",
+    "venue": {
+      "name": "Studio 3 Thessaloniki",
+      "location": "Thessaloniki, Greece",
+      "address": "",
+      "city": "Thessaloniki",
+      "country": "Greece"
+    },
+    "artists": [
+      "Venia Karagiannidou"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2022/02/WhatsApp-Image-2022-02-15-at-11.41.38-576x1024.jpeg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201453",
+    "status": "upcoming",
+    "schedule": "Every Friday"
+  },
+  {
+    "event_id": "panik_event_009",
+    "title": "K.Lioliou & M.Zara | «Cafe Grecque» Lefkosia",
+    "description": "Live performance by K.Lioliou, M.Zara at Cafe Grecque Lefkosia",
+    "venue": {
+      "name": "Cafe Grecque Lefkosia",
+      "location": "Lefkosia, Cyprus",
+      "address": "",
+      "city": "Lefkosia",
+      "country": "Cyprus"
+    },
+    "artists": [
+      "K.Lioliou",
+      "M.Zara"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2021/11/WhatsApp-Image-2021-11-11-at-1.30.48-PM-576x1024.jpeg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201457",
+    "status": "upcoming",
+    "schedule": "Every Friday & Saturday"
+  },
+  {
+    "event_id": "panik_event_010",
+    "title": "Maluma & Eleni Foureira | OAKA Basketball Arena",
+    "description": "Live performance by Maluma, Eleni Foureira at OAKA Basketball Arena",
+    "venue": {
+      "name": "OAKA Basketball Arena",
+      "location": "Athens, Greece",
+      "address": "",
+      "city": "Athens",
+      "country": "Greece"
+    },
+    "artists": [
+      "Maluma",
+      "Eleni Foureira"
+    ],
+    "event_date": "2025-11-08",
+    "event_time": "20:00",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2022/03/WhatsApp-Image-2022-03-04-at-11.15.52.jpeg"
+    ],
+    "category": "Concert",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201460",
+    "status": "upcoming"
+  },
+  {
+    "event_id": "panik_event_011",
+    "title": "Konnie Metaxa | Shamone",
+    "description": "Live performance by Konnie Metaxa at Shamone",
+    "venue": {
+      "name": "Shamone",
+      "location": "Greece",
+      "address": "",
+      "city": "Greece",
+      "country": "Greece"
+    },
+    "artists": [
+      "Konnie Metaxa"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2022/02/WhatsApp-Image-2022-02-17-at-22.05.25-724x1024.jpeg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201466",
+    "status": "upcoming",
+    "schedule": "Every Friday & Saturday"
+  },
+  {
+    "event_id": "panik_event_012",
+    "title": "Josephine | Nterti Concert",
+    "description": "Live performance by Josephine at Nterti Concert",
+    "venue": {
+      "name": "Nterti Concert",
+      "location": "Greece",
+      "address": "",
+      "city": "Greece",
+      "country": "Greece"
+    },
+    "artists": [
+      "Josephine"
+    ],
+    "event_date": "2025-11-10",
+    "event_time": "20:00",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [],
+    "category": "Concert",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201468",
+    "status": "upcoming"
+  },
+  {
+    "event_id": "panik_event_013",
+    "title": "Stefanos Pitsiniagkas | Kyvernio Xanthi",
+    "description": "Live performance by Stefanos Pitsiniagkas at Kyvernio Xanthi",
+    "venue": {
+      "name": "Kyvernio Xanthi",
+      "location": "Xanthi, Greece",
+      "address": "",
+      "city": "Xanthi",
+      "country": "Greece"
+    },
+    "artists": [
+      "Stefanos Pitsiniagkas"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201475",
+    "status": "upcoming",
+    "schedule": "Every Friday & Saturday"
+  },
+  {
+    "event_id": "panik_event_014",
+    "title": "Katerina Lioliou | Lefkosia",
+    "description": "Live performance by Katerina Lioliou at Lefkosia",
+    "venue": {
+      "name": "Lefkosia",
+      "location": "Lefkosia, Cyprus",
+      "address": "",
+      "city": "Lefkosia",
+      "country": "Cyprus"
+    },
+    "artists": [
+      "Katerina Lioliou"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2022/03/WhatsApp-Image-2022-03-15-at-10.10.00.jpeg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201478",
+    "status": "upcoming",
+    "schedule": "Every Friday & Saturday"
+  },
+  {
+    "event_id": "panik_event_015",
+    "title": "Stefanos Pitsiniagkas | Loft Rodos",
+    "description": "Live performance by Stefanos Pitsiniagkas at Loft Rodos",
+    "venue": {
+      "name": "Loft Rodos",
+      "location": "Rhodes, Greece",
+      "address": "",
+      "city": "Rhodes",
+      "country": "Greece"
+    },
+    "artists": [
+      "Stefanos Pitsiniagkas"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2022/02/WhatsApp-Image-2022-02-14-at-15.29.44-819x1024.jpeg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201481",
+    "status": "upcoming",
+    "schedule": "Every Wednesday"
+  },
+  {
+    "event_id": "panik_event_016",
+    "title": "Stelios Legakis | Story Nightclub",
+    "description": "Live performance by Stelios Legakis at Story Nightclub",
+    "venue": {
+      "name": "Story Nightclub",
+      "location": "Greece",
+      "address": "",
+      "city": "Greece",
+      "country": "Greece"
+    },
+    "artists": [
+      "Stelios Legakis"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2021/11/WhatsApp-Image-2022-02-23-at-15.19.13-574x1024.jpeg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201486",
+    "status": "upcoming",
+    "schedule": "Every Friday & Saturday"
+  },
+  {
+    "event_id": "panik_event_017",
+    "title": "Pyx Lax | Christmas Theater",
+    "description": "Live performance by Pyx Lax at Christmas Theater",
+    "venue": {
+      "name": "Christmas Theater",
+      "location": "Greece",
+      "address": "",
+      "city": "Greece",
+      "country": "Greece"
+    },
+    "artists": [
+      "Pyx Lax"
+    ],
+    "event_date": "2025-11-15",
+    "event_time": "20:00",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2021/11/pyxlax-1024x536.jpg"
+    ],
+    "category": "Concert",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201488",
+    "status": "upcoming"
+  },
+  {
+    "event_id": "panik_event_018",
+    "title": "Ilias Vrettos | Ensayar The Four Seasons Bar Thessaloniki",
+    "description": "Live performance by Ilias Vrettos at Ensayar The Four Seasons Bar Thessaloniki",
+    "venue": {
+      "name": "Ensayar The Four Seasons Bar Thessaloniki",
+      "location": "Thessaloniki, Greece",
+      "address": "",
+      "city": "Thessaloniki",
+      "country": "Greece"
+    },
+    "artists": [
+      "Ilias Vrettos"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2021/11/vrettos-1024x1024.jpg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201493",
+    "status": "upcoming",
+    "schedule": "Every Friday & Saturday"
+  },
+  {
+    "event_id": "panik_event_019",
+    "title": "Nicol Saravakou | Stavros Tou Notou",
+    "description": "Live performance by Nicol Saravakou at Stavros Tou Notou",
+    "venue": {
+      "name": "Stavros Tou Notou",
+      "location": "Greece",
+      "address": "",
+      "city": "Greece",
+      "country": "Greece"
+    },
+    "artists": [
+      "Nicol Saravakou"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2021/11/saravakou-707x1024.jpg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201496",
+    "status": "upcoming",
+    "schedule": "Every Friday"
+  },
+  {
+    "event_id": "panik_event_020",
+    "title": "Giannis Grosis | Why Club Serres",
+    "description": "Live performance by Giannis Grosis at Why Club Serres",
+    "venue": {
+      "name": "Why Club Serres",
+      "location": "Serres, Greece",
+      "address": "",
+      "city": "Serres",
+      "country": "Greece"
+    },
+    "artists": [
+      "Giannis Grosis"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2022/03/WhatsApp-Image-2022-03-03-at-12.29.01-1-576x1024.jpeg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201503",
+    "status": "upcoming",
+    "schedule": "Every Saturday"
+  },
+  {
+    "event_id": "panik_event_021",
+    "title": "Katerina Lioliou | Ola Live Lemesos",
+    "description": "Live performance by Katerina Lioliou at Ola Live Lemesos",
+    "venue": {
+      "name": "Ola Live Lemesos",
+      "location": "Lemesos, Cyprus",
+      "address": "",
+      "city": "Lemesos",
+      "country": "Cyprus"
+    },
+    "artists": [
+      "Katerina Lioliou"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2022/03/WhatsApp-Image-2022-03-16-at-16.48.53-1024x1024.jpeg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201505",
+    "status": "upcoming",
+    "schedule": "Every Friday & Saturday"
+  },
+  {
+    "event_id": "panik_event_022",
+    "title": "Giorgos Papadopoulos | Bonsai Stories",
+    "description": "Live performance by Giorgos Papadopoulos at Bonsai Stories",
+    "venue": {
+      "name": "Bonsai Stories",
+      "location": "Greece",
+      "address": "",
+      "city": "Greece",
+      "country": "Greece"
+    },
+    "artists": [
+      "Giorgos Papadopoulos"
+    ],
+    "event_date": "",
+    "event_time": "",
+    "ticket_info": {
+      "price": "",
+      "booking_url": "",
+      "availability": "Check with venue"
+    },
+    "images": [
+      "https://panikmusic.gr/wp-content/uploads/2022/02/WhatsApp-Image-2022-02-23-at-08.17.05-1-667x1024.jpeg"
+    ],
+    "category": "Live Stage",
+    "genre": "Greek Music",
+    "contact_info": {
+      "phone": "",
+      "email": "",
+      "website": "https://panikmusic.gr"
+    },
+    "social_media": {
+      "facebook": "",
+      "instagram": "",
+      "twitter": ""
+    },
+    "additional_details": {
+      "age_restriction": "",
+      "dress_code": "",
+      "duration": "",
+      "language": "Greek"
+    },
+    "source_url": "https://panikmusic.gr/events-mobile/",
+    "scraped_at": "2025-09-18T12:28:11.201507",
+    "status": "upcoming",
+    "schedule": "Every Saturday"
+  }
+]

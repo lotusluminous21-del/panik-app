@@ -48,6 +48,8 @@ export interface Event {
     name: string;
     title: string; // Display title
     date: string;
+    time?: string;
+    schedule?: string;
     venue: string;
     city: string;
     description: string;
@@ -58,6 +60,9 @@ export interface Event {
     images: string[];
     status: 'on_sale' | 'sold_out' | 'coming_soon' | 'cancelled';
     artists: string[];
+    // Extended fields for JSON-sourced events
+    category?: string;
+    artistNames?: string[];
 }
 
 export interface TicketType {
@@ -65,6 +70,25 @@ export interface TicketType {
     name: string;
     price: number;
     available: number;
+}
+
+export interface TicketSelection {
+    ticketTypeId: string;
+    quantity: number;
+}
+
+export interface TicketOrderDraft {
+    eventId: string;
+    items: TicketSelection[];
+}
+
+export interface TicketOrder {
+    eventId: string;
+    items: TicketSelection[];
+    purchaserName: string;
+    purchaserEmail: string;
+    totalAmount: number;
+    createdAt: string;
 }
 
 export interface StoreItem {
